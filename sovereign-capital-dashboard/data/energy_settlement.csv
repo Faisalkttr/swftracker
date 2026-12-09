@@ -1,8 +1,9 @@
 date,corridor,commodity,currency,mechanism,status,note
 2023-03,Russia → China,Crude oil,CNY / RUB,Bilateral banks + CIPS/SPFS,Active,"Majority of seaborne flows invoiced in CNY post-embargo; bilateral trade ~99% settled in RUB/CNY as of Jan 2026"
 2022-04,Russia → India,Crude oil,INR → partly AED/RUB,Rupee vostro accounts,Active (partial),"Trapped-rupee frictions persist (est. hundreds of $B accumulated, RBI yet to allow drawdown); rupee-settled imports jumped to 7.1% of India's total in Mar-May 2026 after Hormuz disruption; Russia also pushing AED settlement"
-2023-06,Iran → China,Crude oil,CNY,Intermediaries / shadow fleet,Active,Sanctions-driven
+2023-06,Iran → China,Crude oil,CNY,Intermediaries / shadow fleet,Active,"Sanctions-driven; US Treasury says payments primarily in RMB via mid-sized Chinese banks; Iran reportedly used RMB in a nascent Hormuz toll scheme (Carnegie, Jun 2026)"
 2024-05,Russia → China,Pipeline gas,RUB/CNY mixed,Power of Siberia renegotiations,Active,Pricing dispute reflects settlement bargaining power
 2023-03,Brazil ↔ China,Broad trade,BRL / CNY,Local clearing banks,Active,Official local-currency framework
-2022-12,Saudi → China,Crude oil,CNY pricing,Under discussion,Watch,"Talks ongoing since 2022; Saudi reportedly did not formally renew 50-year dollar-pricing arrangement (2024); no confirmed formal switch to CNY invoicing as of 2026"
+2022-12,Saudi → China,Crude oil,CNY pricing,Under discussion,Watch,"Talks ongoing since 2022; Saudi reportedly did not formally renew 50-year dollar-pricing arrangement (2024); no confirmed formal switch to CNY invoicing as of 2026; Carnegie (Jun 2026) finds no meaningful RMB oil use by Saudi/UAE/Qatar, all still dollar-pegged"
 2025-10,BRICS,Commodities,Unit — 40% gold / 60% BRICS-currency basket,Pilot (small-scale),Watch,"IRIAS research-institute pilot launched 31 Oct 2025; 100 units issued, each pegged to 1g gold; not an official BRICS central-bank instrument yet"
+2026-03,China CIPS / Gulf,Energy-linked payments (largely financial),CNY,CIPS + PBoC swap lines,Watch,"CIPS daily volume record 920.5B yuan in Mar 2026 (827.9B in Jun) but USD clearing rose in parallel; Carnegie finds no lasting shift in oil settlement"
