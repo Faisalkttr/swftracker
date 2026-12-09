@@ -1,10 +1,10 @@
 dataset,as_of,updated_on,source,expected_cadence_days,cadence_note
-cofer_reserve_shares,2025Q4,2026-09-20,IMF COFER (post-imputation methodology),90,Quarterly IMF release
-cb_gold_annual,2025,2026-09-20,WGC Gold Demand Trends FY-2025,365,Annual WGC full-year figure (Jan/Feb); prior-year revisions common
-cb_gold_buyers,2025,2026-09-20,WGC Gold Demand Trends FY-2025 + Kitco,365,Annual WGC full-year figure (Jan/Feb)
-swift_rmb_share,2026-06,2026-09-20,SWIFT RMB Tracker / Global Currency Tracker,30,Monthly SWIFT release
-cbdc_tracker,2026-08,2026-09-20,Atlantic Council CBDC Tracker + central bank announcements,90,No fixed schedule; quarterly check + event-driven on major status changes
-swf_deals,2026-08,2026-09-20,SEC EDGAR 13F + Global SWF,90,Quarterly 13F filing cycle (45 days after quarter-end); event-driven between
-energy_settlement,2026-08,2026-09-20,Reuters + ministry statements + IRIAS,90,Event-driven; no fixed schedule -- quarterly check recommended
-institutional_adoption,2026-08,2026-09-20,SEC EDGAR + issuer announcements + CNBC/CoinDesk,90,Event-driven; no fixed schedule -- quarterly check recommended
-bonds_fiscal,2026,2026-09-20,IMF Fiscal Monitor / WEO April-2026,182,Semi-annual IMF release (April / October)
+cofer_reserve_shares,2026Q2,2026-12-09,IMF COFER Q2-2026 (released 30 Sep 2026); GBP/CAD/AUD/Other from coferdata.com,90,Quarterly IMF release; Q3-2026 data due ~end Dec 2026. 2026 row = Q2 2026 (partial year); Other includes CHF
+cb_gold_annual,2025,2026-12-09,WGC Gold Demand Trends FY-2025 (checked vs Q3-2026 report),365,Annual WGC full-year figure (Jan/Feb); 2026 YTD Q3 = 675t not added until full year (FY-2026 due ~Feb 2027)
+cb_gold_buyers,2026 YTD-Oct,2026-12-09,WGC central bank statistics via Kitco (Oct 2026 data),365,2026 rows are year-to-date through Oct (partial year); Turkey (-83t) and Russia (-72t) net sellers YTD
+swift_rmb_share,2026-11,2026-12-09,SWIFT Global Currency Tracker (Sep and Nov 2026 PDFs),30,Monthly SWIFT release; Oct/Nov values read from chart tables with unlabeled columns - verify
+cbdc_tracker,2026-12,2026-12-09,ECB progress report (2 Dec 2026) + Bank of Russia/press + Atlantic Council,90,No fixed schedule; quarterly check + event-driven on major status changes
+swf_deals,2026-11,2026-12-09,SEC EDGAR 13F (Q3 2026) + PIF/Aramco releases + press,90,Quarterly 13F cycle (Q4 2026 filings due mid-Feb 2027); event-driven between
+energy_settlement,2026-12,2026-12-09,Carnegie (Jun 2026) + Reuters/Bloomberg + IRIAS,90,Event-driven; no fixed schedule -- quarterly check recommended
+institutional_adoption,2026-12,2026-12-09,CNBC/The Block/PYMNTS + issuer announcements,90,Event-driven; no fixed schedule -- quarterly check recommended
+bonds_fiscal,2026-10 (US); 2026-04 (others),2026-12-09,"IMF Fiscal Monitor Oct-2026 (US only, via secondary report) + Apr-2026",182,Semi-annual IMF release (April / October); non-US rows not yet moved to Oct-2026 edition
