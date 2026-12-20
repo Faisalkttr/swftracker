@@ -9,7 +9,8 @@ from utils.fred import fred_series, fred_status, fred_series_with_fallback, to_b
 
 page_config("Sovereign Capital Flow Dashboard", "🏛️")
 
-st.title("🏛️ Sovereign Capital Flow Dashboard")
+st.title("Sovereign Capital Flow Dashboard")
+st.caption("Reserves · payment rails · CBDCs · sovereign capital · bond markets — curated, sourced, freshness-tracked")
 quote("Don't follow where money is. Follow where the largest pools of money are preparing to go next.")
 
 # ----------------------------------------------------------------------
@@ -172,8 +173,8 @@ for row in (cards[0:3], cards[3:7]):
     for c, (num, title, sub, value, chip_html) in zip(cols, row):
         with c:
             st.markdown(f"""
-            <div style="background:#14161c;border:1px solid #262a33;border-radius:12px;
-                        padding:16px;height:100%">
+            <div style="background:linear-gradient(160deg,#151922,#10131a);border:1px solid #262a33;
+                        border-top:2px solid #D4AF37;border-radius:12px;padding:16px;height:100%">
               <div style="display:flex;justify-content:space-between;align-items:center">
                 <div style="color:#8a8f98;font-size:.75rem">LEVEL {num}</div>
                 {freshness_badge(num) if freshness_available else ""}
