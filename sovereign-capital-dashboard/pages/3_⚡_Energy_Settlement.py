@@ -1,5 +1,5 @@
 import streamlit as st, plotly.graph_objects as go
-from utils.ui import page_config, quote, source_note
+from utils.ui import footer, page_config, quote, source_note
 from utils.io import load_csv
 from utils.market_data import history
 page_config("Level 3 — Energy Settlement", "⚡")
@@ -35,3 +35,5 @@ with c2:
 st.sidebar.markdown("### Ask yourself")
 st.sidebar.write("When oil is paid in dollars, yuan, rubles or local currencies — what does that imply for future reserve demand?")
 source_note("Corridor statuses curated from trade ministry statements and press reporting; refresh monthly.")
+
+footer()

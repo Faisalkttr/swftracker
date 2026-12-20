@@ -1,5 +1,5 @@
 import streamlit as st, pandas as pd, plotly.graph_objects as go
-from utils.ui import page_config, quote, source_note, GOLD
+from utils.ui import footer, page_config, quote, source_note, GOLD
 from utils.io import load_csv
 page_config("Level 1 — Central Bank Reserves", "🏦")
 st.title("🏦 Level 1 · Central Bank Behaviour")
@@ -36,3 +36,5 @@ for q in ["Is gold rising as a share of reserves?", "Is the dollar share falling
     st.sidebar.write("•", q)
 
 source_note("IMF COFER (data.imf.org/COFER), updated quarterly. Values in this repo are a snapshot — verify against latest release.")
+
+footer()

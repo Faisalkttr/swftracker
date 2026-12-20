@@ -1,7 +1,7 @@
 import streamlit as st
 import pandas as pd
 import plotly.graph_objects as go
-from utils.ui import page_config, quote, source_note, GOLD
+from utils.ui import footer, page_config, quote, source_note, GOLD
 from utils.io import load_csv
 from utils.market_data import snapshot
 from utils.news import fetch_news, QUERIES
@@ -306,3 +306,5 @@ if freshness_available:
 
 quote("The biggest clue is not what they say. It's what goes on the balance sheet.")
 source_note("Educational research dashboard — not investment advice. Curated CSVs are snapshots; verify against official sources.")
+
+footer()

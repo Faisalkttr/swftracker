@@ -1,5 +1,5 @@
 import streamlit as st, plotly.graph_objects as go
-from utils.ui import page_config, quote, source_note, GOLD
+from utils.ui import footer, page_config, quote, source_note, GOLD
 from utils.io import load_csv
 from utils.market_data import history
 page_config("Level 7 — Institutional Stack", "🏛️")
@@ -24,3 +24,5 @@ for q in ["Are they offering custody?", "Are they launching ETFs?",
           "Are they building tokenisation infrastructure?", "Are they integrating stablecoins?"]:
     st.sidebar.write("•", q)
 source_note("Adoption matrix: curated from 13F filings (SEC EDGAR), issuer announcements and annual reports — refresh monthly.")
+
+footer()

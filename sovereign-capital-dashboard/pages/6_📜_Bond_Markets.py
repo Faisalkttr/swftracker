@@ -1,7 +1,7 @@
 import streamlit as st
 import pandas as pd
 import plotly.graph_objects as go
-from utils.ui import page_config, quote, source_note
+from utils.ui import footer, page_config, quote, source_note
 from utils.io import load_csv
 from utils.fred import (
     fred_series,
@@ -145,3 +145,5 @@ source_note(
     "Live: FRED API (Treasury yields, foreign holdings). "
     "Curated: bonds_fiscal.csv (IMF Fiscal Monitor) — update semi-annually."
 )
+
+footer()

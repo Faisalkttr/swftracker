@@ -1,5 +1,5 @@
 import streamlit as st, pandas as pd, plotly.graph_objects as go, plotly.express as px
-from utils.ui import page_config, quote, source_note, GOLD
+from utils.ui import footer, page_config, quote, source_note, GOLD
 from utils.io import load_csv
 from utils.market_data import history
 page_config("Level 4 — Gold Flows", "🥇")
@@ -37,3 +37,5 @@ st.sidebar.markdown("### Questions I ask")
 for q in ["Which countries are buying?", "Which are repatriating gold?", "Which are raising gold's reserve ratio?"]:
     st.sidebar.write("•", q)
 source_note("Live price: Yahoo Finance (GC=F). Tonnage: World Gold Council 'Gold Demand Trends' — quarterly PDF, update data/ CSVs each release.")
+
+footer()

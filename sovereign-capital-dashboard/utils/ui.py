@@ -7,7 +7,33 @@ def page_config(title: str, icon: str):
                        menu_items={"About": "Sovereign Capital Flow Dashboard: curated, sourced data on de-dollarisation, reserves, CBDCs and sovereign capital."})
     css()
 
+def apply_plotly_theme():
+    """Give every chart (which all use template='plotly_dark') one consistent house style."""
+    try:
+        import plotly.io as pio
+        t = pio.templates["plotly_dark"]
+        t.layout.update(
+            font=dict(family="Inter, Segoe UI, sans-serif", color="#d5d8de", size=13),
+            colorway=[GOLD, "#4ea8de", "#5ee08a", "#ff7a7a", "#b08cff", "#f2994a", "#56cfe1"],
+            title=dict(font=dict(size=16, color="#e6e8ec"), x=0.01),
+            xaxis=dict(gridcolor="#1d212a", linecolor="#2a2f3a", zerolinecolor="#2a2f3a"),
+            yaxis=dict(gridcolor="#1d212a", linecolor="#2a2f3a", zerolinecolor="#2a2f3a"),
+            legend=dict(bgcolor="rgba(0,0,0,0)", orientation="h", y=-0.2),
+            hoverlabel=dict(bgcolor="#14161c", bordercolor=GOLD, font_color="#e6e8ec"),
+            margin=dict(l=50, r=20, t=50, b=40),
+        )
+    except Exception:
+        pass
+
+def footer():
+    st.markdown(
+        "<hr><div class='src' style='text-align:center'>Sovereign Capital Flow Dashboard · "
+        "Sources: IMF COFER &amp; Fiscal Monitor, World Gold Council, SWIFT, BIS, SEC EDGAR, "
+        "NPCI, Banco Central do Brasil, CIPS, FRED · Curated snapshots; verify against primary sources. "
+        "Not investment advice.</div>", unsafe_allow_html=True)
+
 def css():
+    apply_plotly_theme()
     st.markdown(f"""
     <style>
     /* ---- layout & typography ---- */

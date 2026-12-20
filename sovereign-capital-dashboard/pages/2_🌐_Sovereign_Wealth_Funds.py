@@ -1,5 +1,5 @@
 import streamlit as st, plotly.express as px
-from utils.ui import page_config, quote, source_note
+from utils.ui import footer, page_config, quote, source_note
 from utils.io import load_csv
 page_config("Level 2 — Sovereign Wealth Funds", "🌐")
 st.title("🌐 Level 2 · Sovereign Wealth Funds")
@@ -27,3 +27,5 @@ with c2:
         st.markdown(f"- **{r['fund']}** — {r['target_or_theme']} ({r['date']})")
 
 source_note("Sources: SEC EDGAR 13F filings, Global SWF, Sovereign Wealth Fund Institute, annual reports. Snapshot data — verify before use.")
+
+footer()

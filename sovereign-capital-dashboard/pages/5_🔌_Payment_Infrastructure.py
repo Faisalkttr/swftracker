@@ -1,5 +1,5 @@
 import streamlit as st, pandas as pd, plotly.graph_objects as go
-from utils.ui import page_config, quote, source_note, GOLD
+from utils.ui import footer, page_config, quote, source_note, GOLD
 from utils.io import load_csv
 page_config("Level 5 — Payment Infrastructure", "🔌")
 st.title("🔌 Level 5 · Payment Infrastructure")
@@ -23,3 +23,5 @@ with tab2:
 with tab3:
     st.dataframe(load_csv("cbdc_tracker.csv"), use_container_width=True, hide_index=True)
     source_note("Cross-check vs Atlantic Council CBDC Tracker (atlanticcouncil.org/cbdctracker).")
+
+footer()
