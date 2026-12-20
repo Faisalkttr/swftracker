@@ -11,7 +11,7 @@ c1, c2, c3, c4 = st.columns(4)
 c1.metric("USD share (latest)", f"{cofer['USD'].iloc[-1]:.1f}%", f"{cofer['USD'].iloc[-1]-cofer['USD'].iloc[-2]:+.1f}pp")
 c2.metric("USD share (2000)", f"{cofer['USD'].iloc[0]:.1f}%", f"{cofer['USD'].iloc[-1]-cofer['USD'].iloc[0]:.0f}pp since")
 c3.metric("CNY share", f"{cofer['CNY'].iloc[-1]:.1f}%")
-c4.metric("Gold ≈ share of reserves", "≈19%", "WGC 2024 est. — update quarterly")
+c4.metric("Gold ≈ share of reserves", "≈27%", "End-2025, ECB Jun-2026 report; price-driven")
 
 tab1, tab2 = st.tabs(["Reserve composition", "USD decline"])
 with tab1:

@@ -1,10 +1,10 @@
 system,operator,status,scale,trend,notes
-SWIFT,SWIFT (Belgium),Live,"~11,500 institutions; USD ≈ 45–50% of payment value",Share slowly eroding,Messaging standard; gpi for speed
-CIPS,CNY / PBoC,Live,"1,400+ participants across 100+ countries",Expanding,RMB cross-border clearing
-SPFS,Russian CBR,Live,"~550 users; EAEU links",Domestic+regional,Built post-2014; post-sanctions role
-UPI,NPCI (India),Live,"~13B+ txns/month; PayNow link live",Rapid growth,Retail rails going international
-PIX,Central Bank of Brazil),Live,"~2.6B+ txns/month",Rapid growth,Studied by other EM central banks
-mBridge,BIS hub + CN/TH/AE/HK,MVP (2024),Wholesale mCBDC settlement,Advancing,"BIS exited Oct 2024, project continues"
+SWIFT,SWIFT (Belgium),Live,"~11,500 institutions (older figure); USD ≈ 45–50% of payment value (not re-verified Dec 2026)",Share slowly eroding,Messaging standard; gpi for speed
+CIPS,CNY / PBoC,Live,"1,853 participants (211 direct, 1,642 indirect) at Aug-2026; reach 190+ countries; record 920.5B yuan/day (Mar 2026)",Expanding,RMB cross-border clearing
+SPFS,Russian CBR,Live,"~550 users (older figure; not re-verified Dec 2026); EAEU links",Domestic+regional,Built post-2014; post-sanctions role
+UPI,NPCI (India),Live,"24.7B txns/month (Nov 2026; 21% YoY); ₹31.1 lakh crore; PayNow link live",Rapid growth,Retail rails going international
+PIX,Central Bank of Brazil,Live,"~80B txns in 2025 (R$35.4T); 76B Jan-Oct 2026 (+17.6% YoY); daily record 330.5M (4 Dec 2026)",Rapid growth,Studied by other EM central banks
+mBridge,BIS hub + CN/TH/AE/HK,MVP (2024; status not re-verified Dec 2026),Wholesale mCBDC settlement,Advancing,"BIS exited Oct 2024, project continues"
 BRICS Pay,BRICS working group,Concept / pilot,Prototype blockchain bridge,Watch,Bridge concept; not operational at scale
 INSTEX,EU,Defunct,Non-dollar Iran trade,Defunct,Lesson in political limits of rails
 TIPS,ECB,Live,Instant euro settlement,Stable,Wholesale/instant rails in EUR
